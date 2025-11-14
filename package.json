@@ -10,7 +10,13 @@
   "author": "Wael Yasmina",
   "license": "ISC",
   "dependencies": {
-    "three": "^0.176.0"
+    "n8ao": "^1.10.1",
+    "postprocessing": "^6.38.0",
+    "simplex-noise": "^4.0.3",
+    "three": "^0.176.0",
+    "three-extended-material": "^0.3.0",
+    "three-stdlib": "^2.36.1",
+    "worley-noise": "^2.0.1"
   },
   "devDependencies": {
     "vite": "^5.3.2"
